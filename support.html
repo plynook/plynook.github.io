@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlyNook Support</title>
+<meta name="description" content="Help and troubleshooting for the PlyNook offline 3D cabinet planner.">
+<style>
+:root{color-scheme:light dark;--bg:#f7f6f0;--ink:#202632;--muted:#525a66;--accent:#2045c7;--rule:#d4d4d1}
+@media(prefers-color-scheme:dark){:root{--bg:#191a1c;--ink:#f6f6f7;--muted:#b4b8c0;--accent:#a8c2ff;--rule:#424449}}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.62 system-ui,-apple-system,sans-serif;margin:auto;max-width:44rem;padding:2rem 6vw 3.5rem;overflow-wrap:anywhere}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+header svg{width:40px;height:40px;border-radius:10px;flex:0 0 auto}
+a{color:var(--accent);text-underline-offset:4px}
+h1,h2{line-height:1.2;letter-spacing:-.025em}
+h1{font-size:2.1rem;margin:1.5rem 0 .4rem}
+h2{font-size:1.22rem;margin:0}
+details{border-top:1px solid var(--rule);padding:.9rem 0}
+details:last-of-type{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;font-weight:650;min-height:44px;display:flex;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;padding-left:12px;color:var(--accent);font-weight:700}
+details[open] summary::after{content:"-"}
+details p,details ul,details ol{margin:.65rem 0}
+.note{border-left:3px solid var(--accent);padding:.25rem 0 .25rem .9rem;margin:1rem 0 1.4rem;color:var(--muted)}
+footer{margin-top:2rem;padding-top:1rem;font-size:.95rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="40" height="40" aria-hidden="true">
+  <rect width="108" height="108" fill="#2045C7"/>
+  <g transform="translate(54 54) scale(1.38) translate(-54 -54)">
+    <path fill="#FFF9EC" d="M26,34 Q26,32 29,31 L45,23 Q47,22 50,22 L79,27 Q82,28 82,31 L82,69 Q82,72 79,74 L64,84 Q62,86 58,85 L29,79 Q26,78 26,75 Z"/>
+    <path fill="#B9AE9B" d="M61,39 L81,29 Q82,29 82,32 L82,69 Q82,72 79,74 L64,84 Q62,86 59,85 Z"/>
+    <path fill="#E7DFCE" d="M26,35 Q26,31 30,32 L59,37 Q63,38 63,42 L63,81 Q63,86 58,85 L29,79 Q26,78 26,75 Z"/>
+    <path fill="#172139" d="M31,38 L58,43 L58,79 L31,73 Z"/>
+    <path fill="#544F4A" d="M31,38 L39,40 L39,68 L31,73 Z"/>
+    <path fill="#A89D89" d="M31,73 L39,68 L58,72 L58,79 Z"/>
+    <path fill="#FCF5E4" d="M31,52 L39,47 L58,50 L58,57 Z"/>
+    <path fill="#85ACFF" d="M31,52 L58,57 L58,63 L31,58 Z"/>
+    <path fill="#4770DC" d="M31,57 L58,62 L58,64 L31,59 Z"/>
+  </g>
+</svg>
+<span>PlyNook</span>
+</a>
+<a href="privacy.html">Privacy</a>
+</header>
+<main>
+<h1>Help and support</h1>
+<p>For help or privacy questions, email <a href="mailto:plynook@proton.me">plynook@proton.me</a>. Leave out private files, customer details, photos, receipts and payment information.</p>
+<p class="note">In the current closed test, purchases and paid exports (printing, PDF and CSV) are disabled. Planning, cut diagrams, Snap Builder (up to 10 panels), Photo to Plan and backups all work offline without paying.</p>
+
+<details open>
+<summary>Where do I choose millimeters or inches?</summary>
+<p>Choose <strong>Millimeters</strong> or <strong>Inches</strong> when you first open PlyNook. You can tap <strong>mm</strong> or <strong>in</strong> later to switch display units without changing your exact saved size. The ≈ sign marks a rounded display; check the exact fraction underneath or open the field for the source value.</p>
+</details>
+
+<details>
+<summary>Why did one sheet become two?</summary>
+<p>In the metric example, two 608 mm strips plus a 4 mm saw cut need exactly 1220 mm. A 48 inch sheet measures 1219.2 mm across even before trim. Open <strong>Material</strong> to verify your actual measured sheet width, panel thickness, trim per edge, grain direction and saw cut width (kerf). Enter zero trim if the stock is already prepared.</p>
+</details>
+
+<details>
+<summary>Can PlyNook change my design automatically?</summary>
+<p>No. A depth comparison stays a preview until you tap to apply it. Tap <strong>Keep</strong> to leave your original measurements alone, or <strong>Undo</strong> to reverse an applied change. If your cabinet needs a fixed depth, skip the comparison.</p>
+</details>
+
+<details>
+<summary>How do I enter fractional inches?</summary>
+<p>Switch to inches. For <code>23 11/16</code>, type <code>23</code>, tap Space, type <code>11</code>, tap slash and type <code>16</code>. For <code>23/32</code>, skip the space. You can also tap <strong>Convert units</strong> or type a unit like <code>76.4 cm</code> directly.</p>
+</details>
+
+<details>
+<summary>How do I use Snap Builder?</summary>
+<p>Open <strong>Snap Builder</strong> from the cabinet screen or <strong>Projects</strong>. Start blank, copy your current cabinet or pick a layout. Add boards and uprights in <strong>Build</strong>, drag edges together to snap, and tap a panel’s length for exact sizes. Switch to <strong>3D view</strong> to rotate and inspect joints without moving panels. Up to 10 panels are editable for free in this test build.</p>
+</details>
+
+<details>
+<summary>How does Photo to Plan work?</summary>
+<p>Use a straight-on photo of an open cabinet or shelving unit with clear corners. Adjust the four corner dots and check the shelf and divider counts. If the photo is angled, PlyNook keeps the layout without inventing a size estimate: measure the full outside width and height yourself. Always confirm all dimensions, openings and panel thickness before creating the design. Photos are processed locally and are not saved in projects or backups.</p>
+</details>
+
+<details>
+<summary>How do I back up or move a project?</summary>
+<p>Open <strong>Projects</strong>, then <strong>Back up or restore</strong>, and tap <strong>Save backup</strong>. Save the <code>.plynook.json</code> file somewhere private. A cabinet backup does not include your Snap Builder draft, so back up Snap Builder separately from its <strong>Menu</strong>. Clearing app data or uninstalling removes local work.</p>
+</details>
+
+<details>
+<summary>What should I include if a cut plan looks wrong?</summary>
+<p>Hold off on cutting first. Email <a href="mailto:plynook@proton.me">plynook@proton.me</a> with your app version, device model, Android version, units, part ID and expected versus actual result. Include anonymous cabinet dimensions, panel thickness, measured sheet size before trim, trim per edge, grain direction and saw cut width. Do not send customer names, photos, project files or payment info.</p>
+</details>
+
+<details>
+<summary>Why is Pro unavailable in this test?</summary>
+<p>Google Play Billing is turned off during closed testing so you can test core planning, Snap Builder, Photo to Plan and backups without any payment prompts. Printing, PDF export, CSV export, multiple saved projects and Snap designs above 10 panels remain deferred until billing is enabled in a later build.</p>
+</details>
+</main>
+<footer>
+<p><a href="index.html">PlyNook home</a> · <a href="privacy.html">Privacy policy</a> · <code>app.plynook.cabinet</code></p>
+</footer>
+</body>
+</html>
