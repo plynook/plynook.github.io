@@ -49,8 +49,8 @@ footer{border-top:1px solid var(--rule);margin-top:2rem;padding-top:1rem;font-si
 </header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">App: PlyNook (<code>app.plynook.cabinet</code>) · Publisher: veloctaveinteractive · Effective: December 29, 2026</p>
-<p>PlyNook is an offline cabinet planner. You do not need an account, and PlyNook includes no advertising or third-party analytics SDKs. The closed-test release includes local planning, project backups and sharing. In-app purchases and paid exports (printing, PDF and CSV) are disabled in this test build.</p>
+<p class="meta">App: PlyNook (<code>app.plynook.cabinet</code>) · Publisher: veloctaveinteractive · Effective: December 30, 2026</p>
+<p>PlyNook is an offline cabinet planner. You do not need an account, and PlyNook includes no advertising or third-party analytics SDKs. Optional Pro features (multiple projects, duplication, printing, PDF and CSV export and expanded Snap Builder tools) use a single one-time Google Play purchase.</p>
 <nav aria-label="Sections">
 <a href="#storage">Local storage</a>
 <a href="#photos">Photos</a>
@@ -92,13 +92,14 @@ footer{border-top:1px solid var(--rule);margin-top:2rem;padding-top:1rem;font-si
 <p><strong>Share design</strong> prepares your message and selected files on this device. <strong>Copy text</strong> places the message on the system clipboard. When you tap Share design on the review screen, Android opens its sharing menu. The app you choose receives read access to the attachments and may save or forward them along with the message. The preview image shows the 3D model without your original photo.</p>
 <p>PlyNook keeps temporary share attachments in its private cache (<code>design-shares/</code>). Copies can remain there if you cancel sharing. On startup and before preparing another share, PlyNook tries to delete copies older than 24 hours. This cleanup does not affect copies saved by other apps.</p>
 <p>A cabinet or Snap Builder backup is a readable JSON file containing one design, its units, stock settings and any checked cuts. It excludes purchase records, photos, the separately saved reusable panel, earlier revisions and recovery copies. PlyNook verifies saved backups by reading them back. Storage, retention and synchronization of exported files depend on the destination app or service you choose. Clearing PlyNook’s app data does not delete files already saved elsewhere.</p>
-<p>When paid exports are enabled in a future release, printing or saving PDF/CSV files passes those documents to the print service or document provider you select.</p>
+<p>When you print or save a PDF or CSV file with Pro, the selected print service or document provider receives the document. It may contain your project name and material price.</p>
 </section>
 
 <section id="permissions">
 <h2>Permissions, libraries and purchases</h2>
 <p>PlyNook does not request camera, gallery, storage, microphone, contacts or location permissions. Its two file providers are private (non-exported) and limited to temporary photo capture and share cache directories.</p>
-<p>Purchases and purchase restoration are disabled in the closed-test build. The app does not initialize or connect to Google Play Billing in this test. Because the Google Play Billing Library (<code>billing:9.2.1</code>) is included in the package for a future release, the merged Android manifest includes <code>com.android.vending.BILLING</code> and transitive <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions from Google Data Transport libraries. PlyNook itself does not send your designs or photos to any server. If Google Play Billing is enabled in a later version, this policy will be updated to describe purchase handling.</p>
+<p>PlyNook uses Google Play Billing (<code>billing:9.2.1</code>) for the optional one-time <strong>PlyNook Pro</strong> purchase. Google Play handles pricing, checkout, taxes and purchase recovery. PlyNook receives purchase status from Google Play to unlock Pro and stores a signed purchase record locally in app storage (separately from project files) for offline verification. PlyNook does not send cabinet designs, measurements or photos to Google Play or any developer server. Clearing app data does not cancel a Google Play purchase; use <strong>Restore purchases</strong> under the purchasing Play account to check access again.</p>
+<p>The merged Android manifest includes <code>com.android.vending.BILLING</code> and transitive <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions from Google Data Transport libraries used by the Play Billing dependency.</p>
 </section>
 
 <section id="changes">
@@ -113,7 +114,7 @@ footer{border-top:1px solid var(--rule);margin-top:2rem;padding-top:1rem;font-si
 </section>
 </main>
 <footer>
-<p><a href="index.html">PlyNook home</a> · <a href="support.html">Help and support</a> · Effective December 29, 2026</p>
+<p><a href="index.html">PlyNook home</a> · <a href="support.html">Help and support</a> · Effective December 30, 2026</p>
 </footer>
 </body>
 </html>
